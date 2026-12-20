@@ -1,19 +1,19 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Deepak&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20Deep%20Learning&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="./assets/banner.svg" alt="Deepak - AI Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+%F0%9F%A4%96;Training+and+deploying+ML+models+%F0%9F%9A%80;Turning+data+into+products;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00F0FF&center=true&vCenter=true&width=700&lines=Building+intelligent+systems+%F0%9F%A4%96;Training+%26+deploying+ML+models+%F0%9F%9A%80;Turning+data+into+products+%E2%9A%A1;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=arc-en-fel&label=Profile%20Views&color=0e75b6&style=flat)
-![Followers](https://img.shields.io/github/followers/arc-en-fel?style=flat&logo=github&color=38BDF8)
+![Profile Views](https://komarev.com/ghpvc/?username=arc-en-fel&label=Profile%20Views&color=7b5cff&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/arc-en-fel?style=for-the-badge&logo=github&color=00f0ff&labelColor=0a1230)
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 👋 About Me
 
@@ -23,9 +23,9 @@
 - 🤝 Open to collaborating on AI and ML projects
 - 🌍 Based in Dubai
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Stack
+## ⚡ Tech Stack
 
 **AI / ML**
 
@@ -68,32 +68,32 @@
 ![Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=flat-square&logo=adobelightroom&logoColor=white)
 ![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=flat-square&logo=adobepremierepro&logoColor=white)
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Stats
+## 📡 System Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arc-en-fel&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arc-en-fel&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arc-en-fel&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arc-en-fel&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top languages" />
 
-<img width="100%" src="https://streak-stats.demolab.com?user=arc-en-fel&theme=tokyonight&hide_border=true" alt="Streak stats" />
+<img width="100%" src="https://streak-stats.demolab.com?user=arc-en-fel&theme=radical&hide_border=true" alt="Streak stats" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arc-en-fel&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arc-en-fel&bg_color=0a1230&color=00f0ff&line=7b5cff&point=ff3df2&area_color=7b5cff&area=true&hide_border=true&custom_title=Contribution%20Matrix" alt="Activity graph" />
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🏆 Trophies
+## 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=arc-en-fel&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=arc-en-fel&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📫 Let's Connect
+## 🛰️ Establish Connection
 
 <div align="center">
 
@@ -106,6 +106,6 @@
 
 *"Make it work, make it right, make it fast."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt="footer" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 </div>
