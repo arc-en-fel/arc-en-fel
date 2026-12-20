@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Deepak&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20developer%20%C2%B7%20AI%20tinkerer%20%C2%B7%20Aerospace%20dreamer&descSize=18&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Deepak&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Machine%20Learning%20%C2%B7%20Deep%20Learning&descSize=18&descAlignY=60" width="100%" alt="header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+full-stack+apps+%F0%9F%9A%80;Training+ML+models+%F0%9F%A4%96;Designing+a+drone+from+scratch+%F0%9F%9B%B8;Always+learning%2C+always+shipping" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+intelligent+systems+%F0%9F%A4%96;Training+and+deploying+ML+models+%F0%9F%9A%80;Turning+data+into+products;Always+learning%2C+always+shipping" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,27 +17,22 @@
 
 ## 👋 About Me
 
-- 🔭 Currently building **Workforce Geo**, a field-workforce app with live tracking, tasks, CRM and reports
-- 🛸 Designing **FALCON-X**, a flying-wing UAV concept with ducted fans, simulation first
-- 🤖 Exploring machine learning and applied AI
-- 🌱 Learning: aerodynamics, CFD and simulation, scalable backend design
-- 🤝 Open to collaborating on web, mobile and AI projects
+- 🤖 **AI Engineer** building and deploying machine learning and deep learning systems
+- 🔭 Working on applied AI: model training, evaluation and production pipelines
+- 🌱 Learning: LLMs, MLOps and scalable backend design
+- 🤝 Open to collaborating on AI and ML projects
 - 🌍 Based in Dubai
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Workforce Geo**](https://github.com/arc-en-fel/workforce) | Field workforce management app with live location tracking, timeline, meetings, CRM Lite, tasks, dashboard and reports | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **FALCON-X** | Swept flying-wing UAV research concept, about 2 m span and 5 kg, with distributed ducted fans. Validated in simulation before any build | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-
-> 📌 Pin your 4-6 best repositories on your profile so they show up right under this section.
-
----
-
 ## 🛠️ Tech Stack
+
+**AI / ML**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 **Languages**
 
@@ -46,13 +41,6 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**AI / ML**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 **Web and Mobile**
 
