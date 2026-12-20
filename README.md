@@ -21,7 +21,6 @@
 - 🔭 Working on applied AI: model training, evaluation and production pipelines
 - 🌱 Learning: LLMs, MLOps and scalable backend design
 - 🤝 Open to collaborating on AI and ML projects
-- 🌍 Based in Dubai
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
